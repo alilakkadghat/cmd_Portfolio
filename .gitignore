@@ -1,0 +1,6 @@
+.env
+storage/
+ssh-portfolio
+*.exe
+*.db
+.DS_Store

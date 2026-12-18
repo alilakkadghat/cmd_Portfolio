@@ -1,0 +1,15 @@
+services:
+  ssh-portfolio:
+    build: .
+    container_name: imalibtw-ssh-portfolio
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      # Local testing: ssh -p 2222 localhost
+      # On your VPS, map "22:2222" (after moving VPS admin SSH to another port like 2200)
+      # so visitors can connect cleanly with just: ssh sh.imalibtw.in
+      - "${HOST_SSH_PORT:-2222}:2222"
+    volumes:
+      - ./storage:/app/storage
+      - ./data/profile.json:/app/data/profile.json:ro

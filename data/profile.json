@@ -1,0 +1,185 @@
+{
+  "name": "Aliasgar Lakkadghat",
+  "handle": "imalibtw",
+  "tagline": "AI Engineer & Data Engineer specializing in agentic workflows, LLM pipelines, data platforms, and production-ready ML systems.",
+  "location": "Mumbai, India",
+  "timezone": "Asia/Kolkata",
+  "availability": "Available for AI/Data Engineering & Full-Stack Projects",
+  "email": "mail@imalibtw.in",
+  "personal_email": "ali280306@gmail.com",
+  "phone": "+91 9967793791",
+  "website": "https://www.imalibtw.in",
+  "booking_url": "https://www.imalibtw.in/hire",
+  "github_username": "alilakkadghat",
+  "github_url": "https://github.com/alilakkadghat",
+  "linkedin_url": "https://www.linkedin.com/in/aliasgarlakkadghat/",
+  "education": {
+    "institution": "Mukesh Patel School of Technology Management & Engineering (NMIMS)",
+    "degree": "B.Tech in Artificial Intelligence",
+    "period": "2025 – 2029",
+    "cgpa": "9.47"
+  },
+  "highlights": [
+    "CGPA 9.47 — B.Tech in Artificial Intelligence at NMIMS MPSTME",
+    "Leading ₹1.57 Cr NCSTC-submitted Multimodal AI Research with Jaslok Hospital",
+    "Technical Lead at MPSTME ACM serving 500+ students with 99.95% uptime",
+    "125+ LeetCode problems solved across DSA & SQL"
+  ],
+  "projects": [
+    {
+      "name": "WhisperDraw",
+      "subtitle": "Voice-to-Diagram AI Workspace",
+      "summary": "Local-first, voice-driven diagramming workspace transforming natural-language speech into editable system architectures, process flows, and technical diagrams.",
+      "highlights": [
+        "Context-aware incremental diagram generation using live canvas state, manual edits, and historical snapshots",
+        "Integrated Deepgram speech recognition, Dagre graph layouts, Excalidraw rendering, and Dexie IndexedDB persistence",
+        "Snapshot-based AI version history with undoable changes that preserve user-authored canvas edits"
+      ],
+      "tech": ["Next.js", "Excalidraw", "Deepgram", "Dagre", "Dexie", "Gemini"],
+      "live_url": "https://www.imalibtw.in",
+      "repo_url": "https://github.com/alilakkadghat"
+    },
+    {
+      "name": "Drishti",
+      "subtitle": "Multi-Camera AI Traffic Intelligence",
+      "summary": "Multi-camera traffic intelligence system uniting ANPR, visual re-identification, vehicle trajectory tracking, and predictive congestion forecasting.",
+      "highlights": [
+        "Trajectory gap-filling, point-to-point speed enforcement, cloned-plate detection, and cross-camera convoy analysis",
+        "LSTM/GNN congestion forecasting (15–30 min windows) with a SHA-256 hash-chained tamper-evident audit ledger",
+        "Exposed via a 15-tool FastMCP server and a 7-node LangGraph investigation workflow with a Next.js evidence dashboard"
+      ],
+      "tech": ["Python", "Computer Vision", "ANPR", "PostGIS", "FastMCP", "LangGraph", "Next.js"],
+      "live_url": "https://www.imalibtw.in",
+      "repo_url": "https://github.com/alilakkadghat"
+    },
+    {
+      "name": "CareerOrbit",
+      "subtitle": "AI-Powered Placement Intelligence Platform",
+      "summary": "End-to-end AI placement platform for college students combining resume evaluation, mock interviews, skill-gap analysis, and personalized job recommendations.",
+      "highlights": [
+        "Engineered 10+ REST APIs for auth, resume scoring, AI mock interviews, and job matching",
+        "Interactive 3D elements powered by Three.js and containerized with Docker",
+        "Backed by PostgreSQL and Google Cloud SQL for scalable multi-user performance"
+      ],
+      "tech": ["React", "Node.js", "Express.js", "PostgreSQL", "Gemini", "Three.js", "Docker"],
+      "live_url": "https://careerorbit.imalibtw.in/",
+      "repo_url": "https://github.com/alilakkadghat/Career-Orbit"
+    },
+    {
+      "name": "Spider-Verse 3D Web Experience",
+      "subtitle": "Browser-Based 3D WebGL Game & Interactive World",
+      "summary": "Custom browser-based 3D Spider-Verse interactive world targeting 60 FPS with full DualSense controller support and six puzzle systems.",
+      "highlights": [
+        "Custom Three.js / WebGL rendering, animation, collision detection, and asset-loading pipelines targeting 60 FPS",
+        "Full keyboard, mouse, and PS5 DualSense Gamepad API integration with interactive gameplay mechanics"
+      ],
+      "tech": ["Three.js", "WebGL", "JavaScript", "Gamepad API", "GLSL"],
+      "live_url": "https://webverse.imalibtw.in",
+      "repo_url": "https://github.com/alilakkadghat"
+    },
+    {
+      "name": "Data Analytics & BI Suite",
+      "subtitle": "Swiggy, Netflix & Olympics End-to-End Analytics",
+      "summary": "Exploratory data analysis and executive BI dashboards uncovering revenue volatility, customer churn, and geographic purchasing behavior.",
+      "highlights": [
+        "Analyzed Swiggy revenue volatility, customer concentration, churn, and geographic segmentation",
+        "Built clean ETL pipelines, statistical visualizations, and interactive Power BI dashboards"
+      ],
+      "tech": ["Python", "Pandas", "NumPy", "Matplotlib", "Power BI"],
+      "live_url": "",
+      "repo_url": "https://github.com/alilakkadghat/Swiggy-End-To-End-Data-Analytics"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Software Engineer Intern",
+      "organization": "Samta Foundation",
+      "period": "Oct. 2026 – Present",
+      "location": "India",
+      "type": "Work",
+      "bullets": [
+        "Architected and deployed a centralized health-operations platform in ~1 month using Next.js, TypeScript, PostgreSQL, and Drizzle ORM, replacing paper/Excel workflows across Cataract, Malnutrition, and Family Planning programs.",
+        "Engineered 5-level RBAC with database-level isolation and a unified beneficiary registry featuring real-time Aadhaar & mobile-number duplicate detection.",
+        "Built hierarchical analytics dashboards, 10 operational reports, Redis caching, and automated WhatsApp/SMS reminders."
+      ]
+    },
+    {
+      "role": "Team Lead, Student Researcher & Product Dev",
+      "organization": "Jaslok Hospital & Research Centre (Sanket Setu)",
+      "period": "Oct. 2026 – Present",
+      "location": "Mumbai, India",
+      "type": "Research & Product",
+      "bullets": [
+        "Leading a faculty-guided interdisciplinary research initiative submitted to NCSTC (DST), seeking ₹1.57 crore in funding over 24 months.",
+        "Co-authored a 40-page research proposal covering literature review, rationale, and scientific evidence.",
+        "Driving prototype planning for an on-device multimodal AI system (gesture + facial expression) translating non-speaking patient communication into Hindi, Marathi, and English text/speech.",
+        "Coordinated hospital visits to build a 50-intent Hospital Gesture Vocabulary dataset."
+      ]
+    },
+    {
+      "role": "Technical Lead",
+      "organization": "MPSTME ACM",
+      "period": "Jul. 2025 – Present",
+      "location": "Mumbai, India",
+      "type": "Leadership",
+      "bullets": [
+        "Lead technical development of production platforms serving 500+ students and 50+ committee members.",
+        "Built MerchID (Next.js, FastAPI, PostgreSQL): QR-based digital identity platform with sub-50ms query latency, 100+ concurrent users, and 99.95% uptime.",
+        "Built the ACM Convergence event platform (6+ event pages) and improved frontend load times by 40% (92+ desktop / 85+ mobile Lighthouse)."
+      ]
+    },
+    {
+      "role": "Full-Stack & 3D Web Developer",
+      "organization": "Freelance (webverse.imalibtw.in)",
+      "period": "Jan. 2026 – Present",
+      "location": "Remote",
+      "type": "Freelance",
+      "bullets": [
+        "Designed and built a 60 FPS browser-based 3D Spider-Verse experience using Three.js and WebGL.",
+        "Integrated keyboard, mouse, and PS5 DualSense Gamepad API controls with six interactive puzzle systems."
+      ]
+    },
+    {
+      "role": "Research & Development Team Member",
+      "organization": "NadiAI",
+      "period": "Research Initiative",
+      "location": "Mumbai, India",
+      "type": "Research",
+      "bullets": [
+        "Contributed to the research proposal & system architecture for a 3-channel pulse acquisition platform inspired by Ayurvedic Nadi Pariksha.",
+        "Designed architecture spanning ESP32-S3 sensors, BLE, Flutter, FastAPI, PostgreSQL, and Python signal processing (Random Forest, XGBoost, SVM, 1D CNN).",
+        "Proposed an MCP-integrated AI assistant for natural-language interaction with recorded pulse waveforms."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "category": "AI / ML & Agentic Systems",
+      "items": ["Gemini API", "LangGraph", "LangChain", "FastMCP", "RAG", "OpenCV", "Computer Vision", "LSTM/GNN"]
+    },
+    {
+      "category": "Data Engineering",
+      "items": ["PySpark", "Databricks", "dbt", "Apache Airflow", "Medallion Architecture", "ETL/ELT", "Data Modeling"]
+    },
+    {
+      "category": "Software Engineering",
+      "items": ["Next.js", "React.js", "FastAPI", "Node.js", "Express.js", "TypeScript", "REST APIs", "WebSockets", "JWT", "Drizzle ORM", "SQLAlchemy"]
+    },
+    {
+      "category": "Languages",
+      "items": ["Python", "Java", "SQL", "JavaScript", "TypeScript", "Go"]
+    },
+    {
+      "category": "Data & Analytics",
+      "items": ["Pandas", "NumPy", "Matplotlib", "Jupyter", "Power BI", "EDA", "Statistical Analysis"]
+    },
+    {
+      "category": "Databases & Cloud",
+      "items": ["PostgreSQL", "PostGIS", "Redis", "MySQL", "Neon", "Supabase", "Google Cloud SQL", "GCP"]
+    },
+    {
+      "category": "DevOps & Tools",
+      "items": ["Docker", "Git", "GitHub Actions", "Vercel", "Render", "Jira"]
+    }
+  ]
+}
